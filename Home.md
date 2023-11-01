@@ -12,7 +12,7 @@ Zack Dorward | zdorward | zdorward
 Eric Xiong | exiong |ericxiong1
 
 # Project Part 2 Deliverables
-## [https://github.com/orgs/CMPUT301F23T04/projects/2/views/1](Product Backlog)
+## [Product Backlog](https://github.com/orgs/CMPUT301F23T04/projects/2/views/1)
 ![projectBacklog1](https://github.com/CMPUT301F23T04/AssetArmor/assets/90410232/387431f0-1313-4040-93b9-8280dce6f6e4)
 ![projectBacklog2](https://github.com/CMPUT301F23T04/AssetArmor/assets/90410232/4b5f8ae9-8cef-4ef6-98b1-d76d55cf6ec6)
 ![projectBacklog3](https://github.com/CMPUT301F23T04/AssetArmor/assets/90410232/9d0c8fda-f1ec-400c-94fc-3909d25128fa)
