@@ -14,7 +14,7 @@
 
 #### [7b. UML Diagram](https://github.com/CMPUT301F23T04/AssetArmor/blob/main/doc/CMPUT%20301%20-%20Project%20Part%203.drawio.png)
 
-#### [7c.CRC Cards](https://github.com/CMPUT301F23T04/AssetArmor/blob/main/doc/CRC.pdf)
+#### [7c. CRC Cards](https://github.com/CMPUT301F23T04/AssetArmor/blob/main/doc/CRC.pdf)
 
 #### [8. Sprint Planning and Reviews]
 
