@@ -5,7 +5,7 @@
 | Igor Popov | ipopv | fieldofiris | Refactoring codebase|
 | Alex Zeng | azeng | Pubstare | Add item, edit item field error checks|
 | Wilson Truong | wvtruong | wilsontruong | UML Diagram|
-|Zack Dorward | zdorward | zdorward | Add filters, clear filters|
+|Zack Dorward | zdorward | zdorward |Add filters, clear filters|
 | Erioc Xiong | exiong | ericxiong1|Main Activity View, ListView, add items, view item info, edit item info, delete item, total valuation|
 
 # October 10, 2022
@@ -15,5 +15,5 @@
 | Igor Popov | ipopv | fieldofiris |Pair on tag implementation  and firebase implementation|
 | Alex Zeng | azeng | Pubstare |Bulk select, bulk delete, partially add items function, list selection, and test case framework|
 | Wilson Truong | wvtruong | wilsontruong |Add tags, edit tags, delete tags, test cases|
-|Zack Dorward | zdorward | zdorward |tests for filters|
+|Zack Dorward | zdorward | zdorward |Tests for filters|
 | Erioc Xiong | exiong | ericxiong1|Test cases for MainActivity|
