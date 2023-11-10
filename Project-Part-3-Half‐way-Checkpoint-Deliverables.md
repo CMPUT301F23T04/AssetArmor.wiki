@@ -4,6 +4,6 @@
 
 #### [UML Diagram](https://github.com/CMPUT301F23T04/AssetArmor/blob/main/doc/CMPUT%20301%20-%20Project%20Part%203.drawio.png)
 
-#### [CRC Cards](https://github.com/CMPUT301F23T04/AssetArmor/blob/main/doc/CRC.pdf)
+#### [CRC Cards](https://github.com/CMPUT301F23T04/AssetArmor/blob/main/doc/CRC_Updated_Part3.pdf)
 
 #### [Sprint Planning and Reviews](https://github.com/CMPUT301F23T04/AssetArmor/wiki/Meeting-Agenda)
