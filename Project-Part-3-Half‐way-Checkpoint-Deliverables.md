@@ -16,7 +16,7 @@
 
 #### [7c. CRC Cards](https://github.com/CMPUT301F23T04/AssetArmor/blob/main/doc/CRC.pdf)
 
-#### [8. Sprint Planning and Reviews]
+#### [8. Sprint Planning and Reviews](https://github.com/CMPUT301F23T04/AssetArmor/wiki/Meeting-Agenda)
 
 #### [9. Demonstration]
 
