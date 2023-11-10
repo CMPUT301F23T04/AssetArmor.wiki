@@ -15,5 +15,5 @@
 | Igor Popov | ipopv | fieldofiris |Pair on tag implementation  and firebase implementation|
 | Alex Zeng | azeng | Pubstare |Bulk select, bulk delete, partially add items function, list selection, and test case framework|
 | Wilson Truong | wvtruong | wilsontruong |Add tags, edit tags, delete tags, test cases|
-|Zack Dorward | zdorward | zdorward |Tests for filters|
+|Zack Dorward | zdorward | zdorward |Update CRC cards, edit filter logic|
 | Erioc Xiong | exiong | ericxiong1|Test cases for MainActivity|
