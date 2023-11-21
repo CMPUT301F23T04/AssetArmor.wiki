@@ -4,7 +4,7 @@ Team Members:
 |Name            | CCID     | Github Username|
 |----------------|----------|----------------|
 | Alex Filipescu | filipesc | Alex-Filipescu |
-| Igor Popov | ipopv | fieldofiris |
+| Igor Popov | ipopov | fieldofiris |
 | Alex Zeng | azeng | Pubstare |
 | Wilson Truong | wvtruong | wilsontruong |
 |Zack Dorward | zdorward | zdorward |
