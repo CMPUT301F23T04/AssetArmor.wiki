@@ -1,4 +1,4 @@
-# October 3, 2022
+# November 3, 2023
 |Name            | CCID     | Github Username| Update
 |----------------|----------|----------------| -----|
 | Alex Filipescu | filipesc | Alex-Filipescu | Login & Sign up pages|
@@ -8,7 +8,7 @@
 |Zack Dorward | zdorward | zdorward |Add filters, clear filters|
 | Erioc Xiong | exiong | ericxiong1|Main Activity View, ListView, add items, view item info, edit item info, delete item, total valuation|
 
-# October 10, 2022
+# November 10, 2023
 |Name            | CCID     | Github Username| Update
 |----------------|----------|----------------| -----|
 | Alex Filipescu | filipesc | Alex-Filipescu | Sign up & Login tests, firebase configuration|
@@ -16,4 +16,24 @@
 | Alex Zeng | azeng | Pubstare |Bulk select, bulk delete, partially add items function, list selection, and test case framework|
 | Wilson Truong | wvtruong | wilsontruong |Add tags, edit tags, delete tags, test cases|
 |Zack Dorward | zdorward | zdorward |Update CRC cards, edit filter logic|
-| Erioc Xiong | exiong | ericxiong1|Test cases for MainActivity|
+| Erioc Xiong | exiong | ericxiong1 |Test cases for MainActivity|
+
+# November 24, 2022
+|Name            | CCID     | Github Username| Update
+|----------------|----------|----------------| -----|
+| Alex Filipescu | filipesc | Alex-Filipescu | User profile page, firebase storage setup, password reset email, update user profile picture|
+| Igor Popov | ipopv | fieldofiris |WRITE HERE|
+| Alex Zeng | azeng | Pubstare |WRITE HERE|
+| Wilson Truong | wvtruong | wilsontruong |WRITE HERE|
+|Zack Dorward | zdorward | zdorward |WRITE HERE|
+| Erioc Xiong | exiong | ericxiong1 | WRITE HERE|
+
+# December 4, 2023
+|Name            | CCID     | Github Username| Update
+|----------------|----------|----------------| -----|
+| Alex Filipescu | filipesc | Alex-Filipescu |WRITE HERE|
+| Igor Popov | ipopv | fieldofiris |WRITE HERE|
+| Alex Zeng | azeng | Pubstare |WRITE HERE|
+| Wilson Truong | wvtruong | wilsontruong |WRITE HERE|
+|Zack Dorward | zdorward | zdorward |WRITE HERE|
+| Erioc Xiong | exiong | ericxiong1 | WRITE HERE|
