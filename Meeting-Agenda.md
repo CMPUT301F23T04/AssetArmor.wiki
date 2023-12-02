@@ -23,7 +23,7 @@
 |----------------|----------|----------------| -----|
 | Alex Filipescu | filipesc | Alex-Filipescu | User profile page, firebase storage setup, password reset email, update user profile picture|
 | Igor Popov | ipopv | fieldofiris |WRITE HERE|
-| Alex Zeng | azeng | Pubstare |WRITE HERE|
+| Alex Zeng | azeng | Pubstare |Did comprehensive testing and bug fixes for item filters. Added filter error checking, UI fixes, started on creating scanner|
 | Wilson Truong | wvtruong | wilsontruong |WRITE HERE|
 |Zack Dorward | zdorward | zdorward |WRITE HERE|
 | Erioc Xiong | exiong | ericxiong1 | WRITE HERE|
