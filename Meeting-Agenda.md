@@ -25,7 +25,7 @@
 | Igor Popov | ipopv | fieldofiris |WRITE HERE|
 | Alex Zeng | azeng | Pubstare |Did comprehensive testing and bug fixes for item filters. Added filter error checking, UI fixes, started on creating scanner|
 | Wilson Truong | wvtruong | wilsontruong |WRITE HERE|
-|Zack Dorward | zdorward | zdorward |WRITE HERE|
+|Zack Dorward | zdorward | zdorward |Added sorting functionality|
 | Erioc Xiong | exiong | ericxiong1 | WRITE HERE|
 
 # December 4, 2023
@@ -35,5 +35,5 @@
 | Igor Popov | ipopv | fieldofiris |WRITE HERE|
 | Alex Zeng | azeng | Pubstare |WRITE HERE|
 | Wilson Truong | wvtruong | wilsontruong |WRITE HERE|
-|Zack Dorward | zdorward | zdorward |WRITE HERE|
+|Zack Dorward | zdorward | zdorward |Sorting and filters bug fixes, various UI improvement|
 | Erioc Xiong | exiong | ericxiong1 | WRITE HERE|
