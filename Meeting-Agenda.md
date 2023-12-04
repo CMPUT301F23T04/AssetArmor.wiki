@@ -34,6 +34,6 @@
 | Alex Filipescu | filipesc | Alex-Filipescu |WRITE HERE|
 | Igor Popov | ipopv | fieldofiris |WRITE HERE|
 | Alex Zeng | azeng | Pubstare |WRITE HERE|
-| Wilson Truong | wvtruong | wilsontruong |WRITE HERE|
+| Wilson Truong | wvtruong | wilsontruong |Write tests, bug fixes, feature of adding tags to multiple items plus creating the fragment for it. Updating the UML diagram to reflect the new updated app as well us update the Figma to reflect the new updated app.|
 |Zack Dorward | zdorward | zdorward |Sorting and filters bug fixes, various UI improvement|
 | Erioc Xiong | exiong | ericxiong1 | WRITE HERE|
