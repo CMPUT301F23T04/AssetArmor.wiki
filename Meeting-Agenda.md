@@ -26,7 +26,7 @@
 | Alex Zeng | azeng | Pubstare |Did comprehensive testing and bug fixes for item filters. Added filter error checking, UI fixes, started on creating scanner|
 | Wilson Truong | wvtruong | wilsontruong |Update the Figma to reflect the new updated app and helped test the app|
 |Zack Dorward | zdorward | zdorward |Added sorting functionality|
-| Erioc Xiong | exiong | ericxiong1 | WRITE HERE|
+| Erioc Xiong | exiong | ericxiong1 | Implemented Barcode Scanner using MLKit |
 
 # December 4, 2023
 |Name            | CCID     | Github Username| Update
@@ -36,4 +36,4 @@
 | Alex Zeng | azeng | Pubstare |Finalization and testing of scanner. Additional filter bug fixes. Mass UI verification, additions, modifications. Documentation for all files + javadocs. Demo talking points and presentation organization|
 | Wilson Truong | wvtruong | wilsontruong |bug fixes, feature of adding tags to multiple items plus creating the fragment for it. Updating the UML diagram to reflect the new updated app. Added numbering to Figma panels as asked|
 |Zack Dorward | zdorward | zdorward |Sorting and filters bug fixes, various UI improvements, javadocs and test cases|
-| Erioc Xiong | exiong | ericxiong1 | WRITE HERE|
+| Erioc Xiong | exiong | ericxiong1 | Bug fixes, UI changes, Photograph addition and deletion for edit view, test cases |
