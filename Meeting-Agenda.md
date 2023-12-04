@@ -34,6 +34,6 @@
 | Alex Filipescu | filipesc | Alex-Filipescu |WRITE HERE|
 | Igor Popov | ipopv | fieldofiris |WRITE HERE|
 | Alex Zeng | azeng | Pubstare |Finalization and testing of scanner. Additional filter bug fixes. Mass UI verification, additions, modifications. Documentation for all files + javadocs. Demo talking points and presentation organization|
-| Wilson Truong | wvtruong | wilsontruong |Write tests, bug fixes, feature of adding tags to multiple items plus creating the fragment for it. Updating the UML diagram to reflect the new updated app|
+| Wilson Truong | wvtruong | wilsontruong |bug fixes, feature of adding tags to multiple items plus creating the fragment for it. Updating the UML diagram to reflect the new updated app. Added numbering to Figma panels as asked|
 |Zack Dorward | zdorward | zdorward |Sorting and filters bug fixes, various UI improvement|
 | Erioc Xiong | exiong | ericxiong1 | WRITE HERE|
