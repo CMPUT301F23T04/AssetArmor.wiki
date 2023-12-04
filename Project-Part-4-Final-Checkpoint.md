@@ -1,1 +1,1 @@
-![CMPUT 301 - Project Part 4 UML Diagram drawio](https://github.com/CMPUT301F23T04/AssetArmor/assets/90410232/efedbfcf-07ed-49eb-9981-f02fa63dfdfc)
+#### [UML Diagram](https://github.com/CMPUT301F23T04/AssetArmor/assets/90410232/efedbfcf-07ed-49eb-9981-f02fa63dfdfc)
